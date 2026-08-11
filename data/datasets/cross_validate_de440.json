@@ -1,0 +1,9 @@
+{
+  "fuente": "skyfield + DE440s (JPL Open Ephemeris)",
+  "n_muestras": 2924,
+  "año_tropical_medido_dias": 365.25322,
+  "año_sidereo_medido_dias": 365.25322,
+  "diferencia_vs_oficial_dias": 0.01102,
+  "diferencia_vs_364_dias": 1.25322,
+  "desviacion_vs_364_sigma": 1253.0
+}

@@ -1,0 +1,17 @@
+{
+  "año_tropical_medido_dias": 365.237473,
+  "año_tropical_oficial_dias": 365.2422,
+  "diferencia_vs_oficial_dias": -0.004727,
+  "desviacion_vs_oficial_sigma": 4.7,
+  "año_sidereo_medido_dias": 365.237473,
+  "año_sidereo_oficial_dias": 365.256363004,
+  "diferencia_vs_sidereo_dias": -0.01889,
+  "hipotesis_364_dias": 364.0,
+  "diferencia_vs_364_dias": 1.237473,
+  "desviacion_vs_364_sigma": 1237.0,
+  "veredicto_364": "NO COMPATIBLE",
+  "veredicto_oficial": "COMPATIBLE",
+  "incertidumbre_muestreo_dias": 0.001,
+  "fuente": "JPL Horizons DE441 (Observer, ObsEcLon del Sol, centro Tierra)",
+  "n_muestras": 2925
+}

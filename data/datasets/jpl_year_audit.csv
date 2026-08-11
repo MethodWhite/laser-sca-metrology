@@ -1,0 +1,2 @@
+año_tropical_medido_dias,año_tropical_oficial_dias,diferencia_vs_oficial_dias,desviacion_vs_oficial_sigma,año_sidereo_medido_dias,año_sidereo_oficial_dias,diferencia_vs_sidereo_dias,hipotesis_364_dias,diferencia_vs_364_dias,desviacion_vs_364_sigma,veredicto_364,veredicto_oficial,incertidumbre_muestreo_dias,n_muestras
+365.237473,365.2422,-0.004727,4.7,365.237473,365.256363004,-0.01889,364.0,1.237473,1237.0,NO COMPATIBLE,COMPATIBLE,0.001,2925

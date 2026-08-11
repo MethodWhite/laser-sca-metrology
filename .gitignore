@@ -1,0 +1,20 @@
+# Venv
+.venv/
+venv/
+
+# Builds
+build/
+*.o
+*.so
+
+# Ephemeris (re-descargable, 32MB — se documenta en MANIFEST)
+data/ephemeris/*.bsp
+
+# Caché y datos regenerables
+__pycache__/
+*.pyc
+data/solar_mjd.npy
+data/solar_lon.npy
+
+# Config local
+*.local
